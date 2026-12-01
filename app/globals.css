@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+:root {
+  --brand-bg: #f5f6f3;
+  --brand-bg-alt: #eceee9;
+  --brand-surface: #ffffff;
+  --brand-ink: #0e1b2c;
+  --brand-ink-soft: #57616f;
+  --brand-navy: #0a1930;
+  --brand-navy-soft: #132a47;
+  --brand-teal: #0f8a72;
+  --brand-teal-soft: #e3f1ec;
+  --brand-cobalt: #33517e;
+  --border: #dbdee1;
+  --border-strong: #c6cad0;
+  --on-navy-border: rgba(255, 255, 255, 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --brand-bg: #0b1220;
+    --brand-bg-alt: #0f1a2e;
+    --brand-surface: #111d30;
+    --brand-ink: #f2f4f6;
+    --brand-ink-soft: #a7b0c0;
+    --brand-navy: #060d1a;
+    --brand-navy-soft: #0d1b31;
+    --brand-teal: #28b79b;
+    --brand-teal-soft: rgba(40, 183, 155, 0.12);
+    --brand-cobalt: #7c9bcb;
+    --border: rgba(255, 255, 255, 0.14);
+    --border-strong: rgba(255, 255, 255, 0.22);
+    --on-navy-border: rgba(255, 255, 255, 0.14);
+  }
+}
+
+:root[data-theme="dark"] {
+  --brand-bg: #0b1220;
+  --brand-bg-alt: #0f1a2e;
+  --brand-surface: #111d30;
+  --brand-ink: #f2f4f6;
+  --brand-ink-soft: #a7b0c0;
+  --brand-navy: #060d1a;
+  --brand-navy-soft: #0d1b31;
+  --brand-teal: #28b79b;
+  --brand-teal-soft: rgba(40, 183, 155, 0.12);
+  --brand-cobalt: #7c9bcb;
+  --border: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.22);
+  --on-navy-border: rgba(255, 255, 255, 0.14);
+}
+
+@theme inline {
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-bgAlt: var(--brand-bg-alt);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-ink: var(--brand-ink);
+  --color-brand-inkSoft: var(--brand-ink-soft);
+  --color-brand-navy: var(--brand-navy);
+  --color-brand-navySoft: var(--brand-navy-soft);
+  --color-brand-teal: var(--brand-teal);
+  --color-brand-tealSoft: var(--brand-teal-soft);
+  --color-brand-cobalt: var(--brand-cobalt);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-on-navy-border: var(--on-navy-border);
+
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--brand-bg);
+  color: var(--brand-ink);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--brand-teal);
+  color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
