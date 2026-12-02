@@ -7,7 +7,7 @@ import { contactInfo } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Get in touch with KRD Ventures — KIPRO Centre, Westlands, Nairobi.",
+  description: "Get in touch with KRD Ventures — Embakasi, Nairobi, Kenya",
 };
 
 export default function ContactPage() {

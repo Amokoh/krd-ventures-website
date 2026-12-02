@@ -106,6 +106,9 @@ lib/
 
 ## Admin dashboard (`/admin`)
 
+To try it on your own computer, follow **`LOCAL-DASHBOARD.md`**.
+
+
 Staff sign in at `/admin` to run day-to-day operations:
 
 - **Overview** — shipments in progress, delayed, delivered (30 days), new inquiries.
