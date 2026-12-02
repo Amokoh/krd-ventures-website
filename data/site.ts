@@ -25,11 +25,11 @@ export const siteConfig = {
 };
 
 export const contactInfo = {
-  addressLine: "KIPRO Centre, Westlands",
+  addressLine: "Embakasi",
   city: "Nairobi, Kenya",
   phoneDisplay: "+254 711 277 993",
   phoneHref: "tel:+254711277993",
-  email: "info.krdventuresltd254@gmail.com",
+  email: "info@krdventuresltd.co.ke",
   // Not supplied in the company profile. The Contact page hides each of these
   // until a value is set — e.g. businessHours: "Mon–Fri, 8:00–17:00"
   // (use \n for multiple lines).
